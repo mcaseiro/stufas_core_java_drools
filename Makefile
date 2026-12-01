@@ -125,3 +125,7 @@ watermark-check:
 .PHONY: qualification-check
 qualification-check:
 	$(PYTHON) scripts/qualification_check.py
+
+.PHONY: transport-check
+transport-check:
+	$(PYTHON) scripts/transport_check.py
