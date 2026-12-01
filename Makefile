@@ -120,3 +120,8 @@ scheduled-check:
 .PHONY: watermark-check
 watermark-check:
 	$(PYTHON) scripts/watermark_check.py
+
+
+.PHONY: qualification-check
+qualification-check:
+	$(PYTHON) scripts/qualification_check.py
