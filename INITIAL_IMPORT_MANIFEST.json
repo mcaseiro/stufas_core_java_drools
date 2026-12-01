@@ -1,0 +1,730 @@
+{
+  "format": "STUFAS-INITIAL-IMPORT-1",
+  "milestone": "STF-00-I",
+  "repository": "sintaxes_stufa_core",
+  "legacy_archive_sha256": "131689fe78b260f74d7d2c953b8ead02edffe5f89ccff8afddd0d9821bd63f3d",
+  "codex_upstream_head": "1f2d9fd3bfd925b9bb25ed8a915ef97b859f3e02",
+  "files": {
+    ".gitignore": {
+      "sha256": "b9d1c8cb07b07b066afe3bc47f6ea588cae422e35c993e3bb52f93c579b32d12",
+      "bytes": 69,
+      "executable": false
+    },
+    "AGENTS.md": {
+      "sha256": "903c72075f098c36892774ec7571349419aea7bda37b54a66ee88dda8ab40974",
+      "bytes": 1280,
+      "executable": false
+    },
+    "ARCHITECTURE.md": {
+      "sha256": "6abb197f8cdf55439ec43c81003413098f61e27219d95c5cc589775eaaed08e5",
+      "bytes": 574,
+      "executable": false
+    },
+    "LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357,
+      "executable": false
+    },
+    "Makefile": {
+      "sha256": "a49bf31697b3c898e1d06d241662b0c47bf150fb677c7d30e1a4f19a5126658f",
+      "bytes": 4121,
+      "executable": false
+    },
+    "NOTICE": {
+      "sha256": "43048a65650aca17d8e8430e5b56d97156e3f4c2405b98166a50d0980308e2cd",
+      "bytes": 446,
+      "executable": false
+    },
+    "README.md": {
+      "sha256": "d5bac6750d18f3e4f990642bd95bf96c10e88d8fdb9bc95826910a4d18205dab",
+      "bytes": 961,
+      "executable": false
+    },
+    "audit/README.md": {
+      "sha256": "1ba4208c9e15d00552b3f3af183a74d75b54374e55daaf73398d150cac288cf5",
+      "bytes": 1264,
+      "executable": false
+    },
+    "audit/kb-events.jsonl": {
+      "sha256": "b2867233130879064f252018b217ddaa3b76dadcadd563154e410020560d4c9b",
+      "bytes": 6906,
+      "executable": false
+    },
+    "benchmarks/history.json": {
+      "sha256": "2cf6b8d9bc272c90a57ebf90404e69b470e1b63e09d16e330f6dbbf67d5895a7",
+      "bytes": 63,
+      "executable": false
+    },
+    "cc-kep-v0.1.0/README.md": {
+      "sha256": "f289d8ee3128a322a97cc9c9932be04f8f74b0f7a97a670f85be7fbd5b892a77",
+      "bytes": 720,
+      "executable": false
+    },
+    "cc-kep-v0.1.0/bootstrap/CODEX.md": {
+      "sha256": "36e88f023835ad50237ae8edcca5dbadbdb3e2ec6d7263861711a857a779ce91",
+      "bytes": 939,
+      "executable": false
+    },
+    "cc-kep-v0.1.0/bootstrap/WEB.md": {
+      "sha256": "ada905874f420ba12a47ee000e73a9185bcdaaf9593f44b5cbf32b8846993320",
+      "bytes": 1134,
+      "executable": false
+    },
+    "cc-kep-v0.1.0/prompts/CODEX_TO_WEB.md": {
+      "sha256": "3311d42410878d2c58b96ef996f8df9d4d7ea4aca785e004aeaf4af169e34a50",
+      "bytes": 515,
+      "executable": false
+    },
+    "cc-kep-v0.1.0/prompts/WEB_IMPORT.md": {
+      "sha256": "60f20ca4efec03867084455b4f77921feb7fef65307b026e7205439cc74afdc8",
+      "bytes": 710,
+      "executable": false
+    },
+    "cc-kep-v0.1.0/prompts/WEB_TO_CODEX.md": {
+      "sha256": "85b9b00beba42a868683361340d9436d527242b501bf55c0ab5a15a7083151e3",
+      "bytes": 800,
+      "executable": false
+    },
+    "cc-kep-v0.1.0/protocol/CC-KEP.md": {
+      "sha256": "dd9dd77d8b1c923975f749eea7b3c3036c786d3f2ddeee8587f13be6209ad946",
+      "bytes": 3943,
+      "executable": false
+    },
+    "cc-kep-v0.1.0/schemas/manifest.example.json": {
+      "sha256": "351e590f26d6351e46c3dc63ec599c321d861718a36f54f671ba6042e5b27ac9",
+      "bytes": 454,
+      "executable": false
+    },
+    "docs/README.md": {
+      "sha256": "1617363786a4fd5c842d643dd200c2722aeaa9b2cc717011d4bcb03eee134d3b",
+      "bytes": 600,
+      "executable": false
+    },
+    "docs/architecture/overview.md": {
+      "sha256": "fa55ee716b855bf3ca4a150c663e1cbf072ded1836c70ab62e0bec6c11afa0f8",
+      "bytes": 2764,
+      "executable": false
+    },
+    "docs/architecture/protected-memory-and-sd-recovery.md": {
+      "sha256": "1dc9c52b735c7b5b239fd5f878c24bf57c0ec432aa4394054cd83ce8913a6f62",
+      "bytes": 5746,
+      "executable": false
+    },
+    "docs/developer-guide.md": {
+      "sha256": "9aea9be8ffd2f16f2b383f67e3cfd636cce01369aebd0a17a5a8f1d3de511820",
+      "bytes": 1414,
+      "executable": false
+    },
+    "docs/history/20261130-two-repository-architecture-review.md": {
+      "sha256": "f1d03d5f9fd9a5fa59b831d080f08809adde6a3a1798293201b24dc19fe483c1",
+      "bytes": 23616,
+      "executable": false
+    },
+    "docs/initial-import.md": {
+      "sha256": "ddcaea53a78fe995f19332240310351374bada6a4f45baaf25bfd7112cc37d56",
+      "bytes": 4125,
+      "executable": false
+    },
+    "docs/integration/README.md": {
+      "sha256": "d321a1aaa8dbcca4e0c03f10568f4a281812d42c6bf983c88bc87c4adeb63419",
+      "bytes": 560,
+      "executable": false
+    },
+    "docs/provenance/CODEX_UPSTREAM_ARCHITECTURE.md": {
+      "sha256": "c523c5d42fe239efdff7bdddd0ed8f3978c545cf2fd9544991be5d36458834b1",
+      "bytes": 3467,
+      "executable": false
+    },
+    "docs/provenance/CODEX_UPSTREAM_README.md": {
+      "sha256": "294685a3c3c06b0bc42f9186b17b5358e06f851be4552b9ce1da23cf80fa53bb",
+      "bytes": 2983,
+      "executable": false
+    },
+    "docs/provenance/README.md": {
+      "sha256": "355bf5c64eb17080c7f08945f5907ab94acd0575c274df9fe0e9b9f3eb045381",
+      "bytes": 1999,
+      "executable": false
+    },
+    "docs/provenance/codex-upstream.json": {
+      "sha256": "5e7a0c1f1906efb5bef1721137851ded8e9baad2936df7f391fd236a54ff88eb",
+      "bytes": 5123,
+      "executable": false
+    },
+    "docs/provenance/legacy-source-inventory.json": {
+      "sha256": "d4b9a00123134d466ef97a14dd82912004c8ffd3f12b0411e7b5edf23a3da78a",
+      "bytes": 20009,
+      "executable": false
+    },
+    "docs/roadmap.md": {
+      "sha256": "87dc8f2dadcfb870e74c78b25263070a57936473d5b226b130615e3217d07144",
+      "bytes": 4780,
+      "executable": false
+    },
+    "docs/validation/initial-import.md": {
+      "sha256": "02402f603465b0a174acfedbbe3289c34b0839da60fe2b64ab06c56af1f2b39a",
+      "bytes": 1630,
+      "executable": false
+    },
+    "doctrine/core/000_IMMUTABLE_SAFETY.md": {
+      "sha256": "7112157eb2ee874d3be65f1dcfbd496bc524a6bdd7d37550e5988472ebcceae2",
+      "bytes": 441,
+      "executable": false
+    },
+    "doctrine/development/020_DEVELOPMENT_DOCTRINE.md": {
+      "sha256": "d7c40a6159677563e98933b82e2f119313579b93718ba2dfff4eae60a2b535da",
+      "bytes": 479,
+      "executable": false
+    },
+    "doctrine/global/010_WORKING_DOCTRINE.md": {
+      "sha256": "ba8926c6a789386a8e14e17b0a2492c874e977b709ae7475e52c0460ef4fccd4",
+      "bytes": 445,
+      "executable": false
+    },
+    "doctrine/global/011_BENCHMARK_DOCTRINE.md": {
+      "sha256": "79b4adf088c2ca1329c9153d39c9ef528738fef02f2fdfa9a6ef6f4e5fd1f9c8",
+      "bytes": 2068,
+      "executable": false
+    },
+    "doctrine/global/012_NEXT_ACTIONS_DOCTRINE.md": {
+      "sha256": "075a758f348b2bdc0d0b624d23771619ab09b52d5dab7561f5df7a5b58743e03",
+      "bytes": 1583,
+      "executable": false
+    },
+    "doctrine/project/README.md": {
+      "sha256": "83845c6a443d1bf1d153df44e5023816b2ae238fedba702c20937a2850b903ab",
+      "bytes": 366,
+      "executable": false
+    },
+    "doctrine/project/extensions/20261130_STUFAS_INITIAL_IMPORT.md": {
+      "sha256": "fbd28b3aa6a430234080fe8e5d875ead72f3c06f699434ca5d2f21f2d9e9b2fc",
+      "bytes": 1892,
+      "executable": false
+    },
+    "doctrine/project/extensions/README.md": {
+      "sha256": "288d44e613b7a6c340658c9406220b76c4bb930221ca6ce2ec689e5085cfc7bc",
+      "bytes": 685,
+      "executable": false
+    },
+    "examples/candidate-policy.example.json": {
+      "sha256": "2afcb6aa06cbbb0b4dfdd0595794984128dedd7f496d5bc6392e844ba4363f10",
+      "bytes": 707,
+      "executable": false
+    },
+    "knowledge/audit/stufas/PROVENANCE_20261130223800.md": {
+      "sha256": "1ab16e61c6c7caacbb1a0654470bea3136b8ab542bb8b7a060bb46515fb4e667",
+      "bytes": 1223,
+      "executable": false
+    },
+    "knowledge/checkpoints/stufas/STF_00_I_20261130223800.md": {
+      "sha256": "7a0a424405afebf38766585ec1810fddb61af892f1db5e02720ccdb103f37647",
+      "bytes": 932,
+      "executable": false
+    },
+    "knowledge/contexts/stufas/HISTORICAL_REVIEW_20261130223800.md": {
+      "sha256": "aef9f9780fef34fa8258014dcf7526d9c326b4a5dc17b57e39e20039ff3ed415",
+      "bytes": 23984,
+      "executable": false
+    },
+    "knowledge/contexts/stufas/IDENTITY_20261130223800.md": {
+      "sha256": "6c8deedb0c499181695ed81d5ebd12e5ffbe075cfe22bc9809285f86bd8880e0",
+      "bytes": 3725,
+      "executable": false
+    },
+    "knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261130223800.md": {
+      "sha256": "c16b8e5d7bb144b4e9cae063a35bb74563bfd7caf168bb2900ac264018ddd032",
+      "bytes": 6065,
+      "executable": false
+    },
+    "knowledge/decisions/stufas/INITIAL_IMPORT_DECISIONS_20261130223800.md": {
+      "sha256": "e98fa9c100c35fff86c2e084ade3a3b3b48b9d0ba475d479589f783a43e0c0c1",
+      "bytes": 1261,
+      "executable": false
+    },
+    "knowledge/indexes/stufas/CONTEXT_INDEX_20261130223800.md": {
+      "sha256": "bdc62a52ef231ccb5b0ffc954fb54d9f5226348088552d7dcb9232a0bdd40fc4",
+      "bytes": 836,
+      "executable": false
+    },
+    "knowledge/memories/stufas/AUTHOR_DESIGN_INTENT_20261130223800.md": {
+      "sha256": "0caebb1e31c0f6dd8e780d64cbdee13e9702335115c01805565e98e56d4c9971",
+      "bytes": 6222,
+      "executable": false
+    },
+    "knowledge/requirements/stufas/PROTECTED_MEMORY_SD_RECOVERY_20261130223800.md": {
+      "sha256": "6dcdc5f962f94ff386b31e6419c7d73960e382345a6ed07b4130c388119f162c",
+      "bytes": 6140,
+      "executable": false
+    },
+    "knowledge/requirements/stufas/REPOSITORY_REQUIREMENTS_20261130223800.md": {
+      "sha256": "df9e1f2099f5c96c03a29af1dd056317e41daf07f4eadf33eabf91f316b0d337",
+      "bytes": 1916,
+      "executable": false
+    },
+    "knowledge/roadmap/stufas/MASTER_ROADMAP_20261130223800.md": {
+      "sha256": "9507ce6783e3e2c2598702fb3a3ae4967ec46c5f85e1e88796ba958f51d4eedb",
+      "bytes": 5141,
+      "executable": false
+    },
+    "knowledge/sessions/stufas/SESSION_INITIAL_IMPORT_20261130223800.md": {
+      "sha256": "7f3e72c7bef77c78111ab4768be5ab7e98ae6c6c422e7b5200d508ec642554eb",
+      "bytes": 875,
+      "executable": false
+    },
+    "legacy/.classpath": {
+      "sha256": "f1f6ec3ec3b89603cc1aa1201e110829f035847be84a16b8ec45a927bd3efb02",
+      "bytes": 933,
+      "executable": false
+    },
+    "legacy/.github/FUNDING.yml": {
+      "sha256": "f690d59f576a795f4d57387ff25912ada357fe9eda8b55db1f90e3e7ccec424a",
+      "bytes": 151,
+      "executable": false
+    },
+    "legacy/.gitignore": {
+      "sha256": "1a4c2035357ee40b67ae1b338a912a4d352d258782827f1825df6072a76c295b",
+      "bytes": 27,
+      "executable": false
+    },
+    "legacy/.project": {
+      "sha256": "583276ea84604df278741b0704d64bf99bcd53ef5e745d66b16b853526ded6e2",
+      "bytes": 666,
+      "executable": false
+    },
+    "legacy/.settings/org.eclipse.jdt.core.prefs": {
+      "sha256": "1d6db6f2bf5b497d2a748b39b5cb15ac6381a900a094555a21331c7c1139fdc4",
+      "bytes": 832,
+      "executable": false
+    },
+    "legacy/.settings/org.eclipse.m2e.core.prefs": {
+      "sha256": "73e2bc42062725b3acdddce7ca0cdda43ec65574ed30391ea2d6fabdc269e0e4",
+      "bytes": 86,
+      "executable": false
+    },
+    "legacy/README.md": {
+      "sha256": "5b5d00dbe65d4c0cd839f8c5f1ad9a7477d1c1e300a9cfc0c99f4318f92c926f",
+      "bytes": 96,
+      "executable": false
+    },
+    "legacy/arduino2Serial/Command.java": {
+      "sha256": "27f5eaae65ed15f57ac42e2c04a77274487a92a147051333f6325e31e278a2eb",
+      "bytes": 3083,
+      "executable": false
+    },
+    "legacy/arduino2Serial/CommandArguments.java": {
+      "sha256": "9b381ec5648faf765d6d8ae6d603feb2fa286360ba7e5d3b5661b113f1edd869",
+      "bytes": 452,
+      "executable": false
+    },
+    "legacy/arduino2Serial/CommandIO.java": {
+      "sha256": "8cd28b130fb2160df6e33f5a44942ea7bdd5e043b274c9e345fafe95f713bc0e",
+      "bytes": 2957,
+      "executable": false
+    },
+    "legacy/arduino2Serial/CommandIOArgs.java": {
+      "sha256": "489fc2b16cf5d026008ba92b02f3edaf48628f2e814c85d6a3502ed029716250",
+      "bytes": 169,
+      "executable": false
+    },
+    "legacy/arduino2Serial/Main.java": {
+      "sha256": "72cf8fea51ddcaf8ec8a6bb8f1b496e457918428730cc73cf98d298f9572e6b4",
+      "bytes": 3654,
+      "executable": false
+    },
+    "legacy/arduino2Serial/MessageQueue.java": {
+      "sha256": "19ef9fbf09c559cb647c24090ffeff230dba73dd240e22a9f564673846d373e4",
+      "bytes": 660,
+      "executable": false
+    },
+    "legacy/assembly.sh": {
+      "sha256": "1aaed24cd13960a3036bf968e2bbd5b1fc29ab8d12ac5368365b39414db9d322",
+      "bytes": 59,
+      "executable": true
+    },
+    "legacy/bin/br/com/sintechs/stufaSerialRead/Main.class": {
+      "sha256": "6ef389efd4713811dc8da67bfdb75ca6b4c1dffd6da49652cf223b3be53e4d63",
+      "bytes": 1940,
+      "executable": false
+    },
+    "legacy/bin/br/com/sintechs/stufaSerialRead/MessageReaderThread.class": {
+      "sha256": "bf4e84ae937c3aacf82b277354817fd35a2ab3557add94c43e53b376c8eda392",
+      "bytes": 2279,
+      "executable": false
+    },
+    "legacy/dependency-reduced-pom.xml": {
+      "sha256": "99c11b3ba7c4f49918c53a9d14020ef86be612714deeca503e806553f8b4752d",
+      "bytes": 1574,
+      "executable": false
+    },
+    "legacy/lib/arduino-src/AlertBox.java": {
+      "sha256": "300b65d3b22cc70b28827dd10a1b73d2b3e7f8a22bb677c477f3047750e935ac",
+      "bytes": 908,
+      "executable": false
+    },
+    "legacy/lib/arduino-src/Arduino.java": {
+      "sha256": "cbe36f58e4070eadd694d2b9f70458215c311c737c2cbc182406cff38c60efcb",
+      "bytes": 3873,
+      "executable": false
+    },
+    "legacy/lib/arduino-src/PortDropdownMenu.java": {
+      "sha256": "10db2aadad53413bc32a36c86514940e61ec569d1c60d639e55663ac49700639",
+      "bytes": 415,
+      "executable": false
+    },
+    "legacy/lib/arduino.jar": {
+      "sha256": "1cf9b04a21e4139b10b24ab71845fbbc87e0fb28eb5d7d8defbc22ca8c0d463b",
+      "bytes": 6873,
+      "executable": false
+    },
+    "legacy/pom.xml": {
+      "sha256": "a3b2a5d13f13dc783e87d4f83696cd33185fca174a91b81754b7168112371a76",
+      "bytes": 4150,
+      "executable": false
+    },
+    "legacy/resources/META-INF/kmodule.xml": {
+      "sha256": "1dc093b44c77dc5ff079a022c84fdec6823c10e6540808e1a7be0721bc19956a",
+      "bytes": 487,
+      "executable": false
+    },
+    "legacy/resources/resources/rules/boards/arduino_climatizaion_boards/actuation.drl": {
+      "sha256": "7bda4a035f144d91e509a49aebb0f21f1cdcd6445a5607208b452825b170fbc6",
+      "bytes": 3172,
+      "executable": false
+    },
+    "legacy/resources/resources/rules/boards/arduino_climatizaion_boards/climatization.drl": {
+      "sha256": "151ce72ba2cb83af5905db6849c609072ce21c9a0d8ddf7916fd6cfffb986aa3",
+      "bytes": 5931,
+      "executable": false
+    },
+    "legacy/resources/resources/rules/boards/test_leo/regra1.drl": {
+      "sha256": "1fdf792f68f4152562921df508adda8ba748c45a29c6f20c547fd74a29bd349b",
+      "bytes": 671,
+      "executable": false
+    },
+    "legacy/resources/resources/rules/handlers/event_handler.drl": {
+      "sha256": "12483d220467987d5f9d8c84710ee884039b1026b47b53f11656690b980a1191",
+      "bytes": 1171,
+      "executable": false
+    },
+    "legacy/resources-docs/concepts": {
+      "sha256": "09993aa7fb74bc9c217501ed092b9200d88a0b03fa5efbc91e65826b1acc1663",
+      "bytes": 4728,
+      "executable": false
+    },
+    "legacy/resources-docs/ml": {
+      "sha256": "31e9b3efc54c91d24992aef5604d66f704b5b21d9c10081e63dbda7047b66e4d",
+      "bytes": 976,
+      "executable": false
+    },
+    "legacy/resources-docs/specs.odt": {
+      "sha256": "552d1cfe1907f0f72eb8f14e00d83b6b5b8d12a4542f956927162dca00d532b6",
+      "bytes": 547499,
+      "executable": false
+    },
+    "legacy/resources-docs/yaproject.odt": {
+      "sha256": "f808ca8fc89359ef197b516d64090b46338db5ceb6c7f2eefddace2872270c47",
+      "bytes": 223229,
+      "executable": false
+    },
+    "legacy/resources-docs/yaproject.pdf": {
+      "sha256": "097bc592d51bdc3f1a4d0de48114cd35b290a9b5852c04200c7cdb94b3ed506e",
+      "bytes": 314309,
+      "executable": false
+    },
+    "legacy/resources-docs/yaproject2.odt": {
+      "sha256": "fe5bdb5b2ecad88e72983b7cd90aad72656649dca6120b78ad268a48fc683e3d",
+      "bytes": 64991,
+      "executable": false
+    },
+    "legacy/resources-docs/yaproject2.pdf": {
+      "sha256": "9e6a754d00991b7ce0e96397b3fa9551ebaf5de2392a38d929e0719a5677b9bd",
+      "bytes": 274435,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/GlobalProperties.java": {
+      "sha256": "272f18ed1c8d53aa05a4d7a9eb4ef64447f938a38a9573bffcab4b721c6070a1",
+      "bytes": 18472,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/Main.java": {
+      "sha256": "82bc2adae053e6b315c8f42ac5c4508c9a3f545a79f4b9ca6d6da83781d8594b",
+      "bytes": 1261,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/MessageQueue.java": {
+      "sha256": "22a7d74049d7641aca0c8e7aabc52be4fe9254fda4818a670832c29a55135cc8",
+      "bytes": 646,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/MessageReaderThread.java": {
+      "sha256": "ba016ecd9fa1f3f337a34726cbfd07afa04fc5c7ae119059e607417b633bbb24",
+      "bytes": 4021,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/customer_models/ClimatizationModuleData.java": {
+      "sha256": "e7701e49513df2fb107a95010ca78aa8959b9e9f7286869afc1c5cbe95d26dfc",
+      "bytes": 3605,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/drools/DebugEventListener.java": {
+      "sha256": "9ed9e1e4486a396c5337c618ad2b6a9412e6cb2f988faec8ea03b55ba7f2e24f",
+      "bytes": 577,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/drools/DroolsActionHandler.java": {
+      "sha256": "60d9c5b4fde1fef23d7d357f878d65c3e2b01e21b24bb831cfad34510a72d145",
+      "bytes": 2392,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/drools/EventHandler.java": {
+      "sha256": "4139609c680e03ad3bf5e460a95d8f74c123c54b52f7220926ad5b9edf6fe2fa",
+      "bytes": 1055,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/drools/ExpertSystemHandler.java": {
+      "sha256": "bac55da815722ce0aa0db86024ac45b6093a22b7b8ee31c0adeb6bf95a6d9fbb",
+      "bytes": 5781,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/ipc/IPCHandler.java": {
+      "sha256": "1f0611fe492d4c20d7b90a785b34a41706be70cc7e650e37d438f1de1ba1592f",
+      "bytes": 1093,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/ipc/IPCMessage.java": {
+      "sha256": "49648f0e70ac887ccc9438c6c26432d4aace447b4861c1a17c6d326f6a5dad12",
+      "bytes": 1198,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/ipc/IPCServer.java": {
+      "sha256": "da091747dbb2f02e0fee8bffe73e0dc35529b717dd0f6198be77b5baff084801",
+      "bytes": 1647,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/ipc/IPCWriteInterrupt.java": {
+      "sha256": "17a9e9dbef465d17322838fdbe80ef14d24a3e76b1977f3c37f11be4415b3cf8",
+      "bytes": 730,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/models/ClimatizationEvent.java": {
+      "sha256": "84566afcc686301dc1e493dd4dae2690cfd0bcba5b9dbb12b974f624290ed734",
+      "bytes": 7383,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/models/ClimatizationEventHandler.java": {
+      "sha256": "e55acd34f727b51d1fd54d43e773923439dcf6e85459d7d0f2d0d5bae4eff8c0",
+      "bytes": 5178,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/models/ClimatizationEventStack.java": {
+      "sha256": "3bc3f4c73d40132f1f63580c11139dbc9fbd7a609ad414af16b0d23b67bfb69b",
+      "bytes": 11495,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/models/RuleEvent.java": {
+      "sha256": "85781b981f4822a6bfc40b6ef845d811d3b6cbc5ee24a0b9f679fe29a276f7e5",
+      "bytes": 7305,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/models/Utils.java": {
+      "sha256": "1c33643ede1546215ee34a33f07b5c539505350616c7a72f5448873411d22fd2",
+      "bytes": 433,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/models/VgerActuator.java": {
+      "sha256": "157608f7b4831c412b63991ae6da52422f1851377aaf3045de12288d52e34e99",
+      "bytes": 5395,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/models/VgerAlert.java": {
+      "sha256": "1b0cef3f16089df7e5b347c3b57f6d6c603ac4052db5bd16cfece9b7b9929161",
+      "bytes": 1354,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/models/VgerModule.java": {
+      "sha256": "bc9fd7a95d9a31fbd717b07632f62885039773dcb93af8cda5575d0931145b91",
+      "bytes": 5427,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/models/VgerModulesType.java": {
+      "sha256": "1798d801a292cbd37ab8d0d763b45eefd4de8898cfb18c87d5396e418e4f1988",
+      "bytes": 2937,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/models/VgerSampling.java": {
+      "sha256": "7e85834b5c3f295acd62fe6af87e424111d2d8cdaebe4048181beb64f58ae166",
+      "bytes": 9552,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/models/VgerSamplingActuator.java": {
+      "sha256": "dd588d472cf400ab2b037ef6583e7fabaaca7dad00dc6a46a52f2e0e813f3507",
+      "bytes": 5051,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/models/VgerSamplingPack.java": {
+      "sha256": "f0933d575f54fc2a9f1dcdcd399a82ced65a45e469fa625ac634fcede49292cf",
+      "bytes": 971,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/models/VgerSamplingSensor.java": {
+      "sha256": "b6a4dda04ec242cd81d3996793e39ff62009f0c52a79710922f4cd8d93438936",
+      "bytes": 4758,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/models/VgerSensor.java": {
+      "sha256": "31979bcf16e05dc10d2cd209ea9737e56805b1896c32d11a583d4585574d7d60",
+      "bytes": 4772,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/modules/ModulesHandler.java": {
+      "sha256": "de405241fe850784d724033a52aeaaa1edb516470995904b92b3125ad8ed5c79",
+      "bytes": 2715,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/rest/RESTClient.java": {
+      "sha256": "c45da7917ed3172fdfd627f4ed2da6d460b041c1534d58348eb5156453cdc1ff",
+      "bytes": 16314,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/serial/SerialComm.java": {
+      "sha256": "c30b6065d407fc3aab814abdcc39fddcee3c390c8a0d39c982dd64f66c041c85",
+      "bytes": 7272,
+      "executable": false
+    },
+    "legacy/src/br/com/vger/stufa/serial/SerialCommunicationHandler.java": {
+      "sha256": "66f696523266ff33dd89580f5b5998138a20a0bffe7f71edca2aa9d21f79804c",
+      "bytes": 2557,
+      "executable": false
+    },
+    "legacy/src/log4j.properties": {
+      "sha256": "47293a42addec2c39400aa808294f9192c4252251a480c34581da17f6c2163f9",
+      "bytes": 846,
+      "executable": false
+    },
+    "prompts/CODEX_BOOTSTRAP.md": {
+      "sha256": "36e88f023835ad50237ae8edcca5dbadbdb3e2ec6d7263861711a857a779ce91",
+      "bytes": 939,
+      "executable": false
+    },
+    "prompts/CODEX_TO_WEB.md": {
+      "sha256": "3311d42410878d2c58b96ef996f8df9d4d7ea4aca785e004aeaf4af169e34a50",
+      "bytes": 515,
+      "executable": false
+    },
+    "prompts/STUFAS_CONTINUATION.md": {
+      "sha256": "9b5fc5594840d5079a7ac5d3650f8dba010a749fa0d7725af79547663e54fa26",
+      "bytes": 842,
+      "executable": false
+    },
+    "prompts/WEB_BOOTSTRAP.md": {
+      "sha256": "ada905874f420ba12a47ee000e73a9185bcdaaf9593f44b5cbf32b8846993320",
+      "bytes": 1134,
+      "executable": false
+    },
+    "prompts/WEB_IMPORT.md": {
+      "sha256": "60f20ca4efec03867084455b4f77921feb7fef65307b026e7205439cc74afdc8",
+      "bytes": 710,
+      "executable": false
+    },
+    "prompts/WEB_TO_CODEX.md": {
+      "sha256": "85b9b00beba42a868683361340d9436d527242b501bf55c0ab5a15a7083151e3",
+      "bytes": 800,
+      "executable": false
+    },
+    "protocol/CC-KEP.md": {
+      "sha256": "dd9dd77d8b1c923975f749eea7b3c3036c786d3f2ddeee8587f13be6209ad946",
+      "bytes": 3943,
+      "executable": false
+    },
+    "runtime/.gitkeep": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "executable": false
+    },
+    "schemas/manifest.example.json": {
+      "sha256": "351e590f26d6351e46c3dc63ec599c321d861718a36f54f671ba6042e5b27ac9",
+      "bytes": 454,
+      "executable": false
+    },
+    "scripts/benchmark.py": {
+      "sha256": "3c0e63bd1d2c8f571bd95c01cf5d7330732b40b0f68d1b92e478e92dae2bac4d",
+      "bytes": 11522,
+      "executable": false
+    },
+    "scripts/cc.py": {
+      "sha256": "8c8cff5d26dd17f69d830072068e0bf9136d4616d8e4de4e5d5d0111ad79a047",
+      "bytes": 16679,
+      "executable": false
+    },
+    "scripts/doctrine_engine.py": {
+      "sha256": "9ac42b2a0cba193219d206f7d933d901bd99a2ebe9daa6e36da3b51eb6931098",
+      "bytes": 6409,
+      "executable": false
+    },
+    "scripts/git_revisions.py": {
+      "sha256": "87fdaf1c3e354784de1644fc22e8117a301542aa341d79f6b876776d7769115f",
+      "bytes": 2918,
+      "executable": false
+    },
+    "scripts/kb_audit.py": {
+      "sha256": "47f6b3cdead71508fb767099e6bad76e3826c80f60e19b504543d0cd6e0d7e7a",
+      "bytes": 4031,
+      "executable": false
+    },
+    "scripts/kb_inspect.py": {
+      "sha256": "f2636459308feef39d8747579529bd965cd1a6bcc14f587adebd2a71b9bebbb5",
+      "bytes": 1863,
+      "executable": false
+    },
+    "scripts/review_overlay.py": {
+      "sha256": "bac96b3fc8bcc12787b9b6eb2a5d859bbc3f3d403fea6d79361eafce3eb2b123",
+      "bytes": 4833,
+      "executable": false
+    },
+    "scripts/verify_initial_import.py": {
+      "sha256": "48acd09d7f87da52183e73de5dc6c051a2118233c0b7222bfc8f06ae66df1c1c",
+      "bytes": 3960,
+      "executable": false
+    },
+    "scripts/workflow.py": {
+      "sha256": "897ff455e22f31bd16f068cbe5f6e3d8c1e61646df727fa617c726428562ee3e",
+      "bytes": 15359,
+      "executable": false
+    },
+    "tests/test_benchmark.py": {
+      "sha256": "ffc7f12443b9ce3d83ada556a54d29cce98ec4d3f0af37c60a5b13eae0422ea7",
+      "bytes": 4196,
+      "executable": false
+    },
+    "tests/test_cc.py": {
+      "sha256": "6d81cb68e88a95b8d736bc57c7d42e6da44d7dea055a979e8f8814c4dab128d1",
+      "bytes": 1126,
+      "executable": false
+    },
+    "tests/test_doctrine_engine.py": {
+      "sha256": "9b99cc484fd388ba4a8a7a4d331a6456dd0b0027976b1ca6a1c5d48501ebf48d",
+      "bytes": 5758,
+      "executable": false
+    },
+    "tests/test_git_revisions.py": {
+      "sha256": "48845dd216148899f56b99b6fa1cfc57bad9aa0b7f2fa4fb6e47d1db5cb12e05",
+      "bytes": 2487,
+      "executable": false
+    },
+    "tests/test_kb_audit.py": {
+      "sha256": "fa037467698aed6e44638df173dfaab5aa43d53df28d3d65bc531488cacec619",
+      "bytes": 2201,
+      "executable": false
+    },
+    "tests/test_portable_workflow.py": {
+      "sha256": "60cd29a6f6e6edb0fe601983c3b199dadd96ac38f30939e9bff3956334361d35",
+      "bytes": 5927,
+      "executable": false
+    },
+    "tests/test_readiness.py": {
+      "sha256": "813520efaad12a3bb84a46b8f956e4c9f82e753a8ed7bbe4d3f9d9158a733473",
+      "bytes": 1516,
+      "executable": false
+    }
+  },
+  "note": "Manifest excludes its own hash; outer ZIP SHA256 independently reported. Initial import only; no prior Git HEAD."
+}

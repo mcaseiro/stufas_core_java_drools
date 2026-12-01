@@ -1,0 +1,499 @@
+{
+  "source": "sintaxes_stufa_core-master.zip",
+  "source_sha256": "131689fe78b260f74d7d2c953b8ead02edffe5f89ccff8afddd0d9821bd63f3d",
+  "source_git_head": null,
+  "included": [
+    {
+      "original_path": ".classpath",
+      "sha256": "f1f6ec3ec3b89603cc1aa1201e110829f035847be84a16b8ec45a927bd3efb02",
+      "bytes": 933,
+      "executable": false,
+      "imported_path": "legacy/.classpath"
+    },
+    {
+      "original_path": ".github/FUNDING.yml",
+      "sha256": "f690d59f576a795f4d57387ff25912ada357fe9eda8b55db1f90e3e7ccec424a",
+      "bytes": 151,
+      "executable": false,
+      "imported_path": "legacy/.github/FUNDING.yml"
+    },
+    {
+      "original_path": ".gitignore",
+      "sha256": "1a4c2035357ee40b67ae1b338a912a4d352d258782827f1825df6072a76c295b",
+      "bytes": 27,
+      "executable": false,
+      "imported_path": "legacy/.gitignore"
+    },
+    {
+      "original_path": ".project",
+      "sha256": "583276ea84604df278741b0704d64bf99bcd53ef5e745d66b16b853526ded6e2",
+      "bytes": 666,
+      "executable": false,
+      "imported_path": "legacy/.project"
+    },
+    {
+      "original_path": ".settings/org.eclipse.jdt.core.prefs",
+      "sha256": "1d6db6f2bf5b497d2a748b39b5cb15ac6381a900a094555a21331c7c1139fdc4",
+      "bytes": 832,
+      "executable": false,
+      "imported_path": "legacy/.settings/org.eclipse.jdt.core.prefs"
+    },
+    {
+      "original_path": ".settings/org.eclipse.m2e.core.prefs",
+      "sha256": "73e2bc42062725b3acdddce7ca0cdda43ec65574ed30391ea2d6fabdc269e0e4",
+      "bytes": 86,
+      "executable": false,
+      "imported_path": "legacy/.settings/org.eclipse.m2e.core.prefs"
+    },
+    {
+      "original_path": "README.md",
+      "sha256": "5b5d00dbe65d4c0cd839f8c5f1ad9a7477d1c1e300a9cfc0c99f4318f92c926f",
+      "bytes": 96,
+      "executable": false,
+      "imported_path": "legacy/README.md"
+    },
+    {
+      "original_path": "arduino2Serial/Command.java",
+      "sha256": "27f5eaae65ed15f57ac42e2c04a77274487a92a147051333f6325e31e278a2eb",
+      "bytes": 3083,
+      "executable": false,
+      "imported_path": "legacy/arduino2Serial/Command.java"
+    },
+    {
+      "original_path": "arduino2Serial/CommandArguments.java",
+      "sha256": "9b381ec5648faf765d6d8ae6d603feb2fa286360ba7e5d3b5661b113f1edd869",
+      "bytes": 452,
+      "executable": false,
+      "imported_path": "legacy/arduino2Serial/CommandArguments.java"
+    },
+    {
+      "original_path": "arduino2Serial/CommandIO.java",
+      "sha256": "8cd28b130fb2160df6e33f5a44942ea7bdd5e043b274c9e345fafe95f713bc0e",
+      "bytes": 2957,
+      "executable": false,
+      "imported_path": "legacy/arduino2Serial/CommandIO.java"
+    },
+    {
+      "original_path": "arduino2Serial/CommandIOArgs.java",
+      "sha256": "489fc2b16cf5d026008ba92b02f3edaf48628f2e814c85d6a3502ed029716250",
+      "bytes": 169,
+      "executable": false,
+      "imported_path": "legacy/arduino2Serial/CommandIOArgs.java"
+    },
+    {
+      "original_path": "arduino2Serial/Main.java",
+      "sha256": "72cf8fea51ddcaf8ec8a6bb8f1b496e457918428730cc73cf98d298f9572e6b4",
+      "bytes": 3654,
+      "executable": false,
+      "imported_path": "legacy/arduino2Serial/Main.java"
+    },
+    {
+      "original_path": "arduino2Serial/MessageQueue.java",
+      "sha256": "19ef9fbf09c559cb647c24090ffeff230dba73dd240e22a9f564673846d373e4",
+      "bytes": 660,
+      "executable": false,
+      "imported_path": "legacy/arduino2Serial/MessageQueue.java"
+    },
+    {
+      "original_path": "assembly.sh",
+      "sha256": "1aaed24cd13960a3036bf968e2bbd5b1fc29ab8d12ac5368365b39414db9d322",
+      "bytes": 59,
+      "executable": true,
+      "imported_path": "legacy/assembly.sh"
+    },
+    {
+      "original_path": "bin/br/com/sintechs/stufaSerialRead/Main.class",
+      "sha256": "6ef389efd4713811dc8da67bfdb75ca6b4c1dffd6da49652cf223b3be53e4d63",
+      "bytes": 1940,
+      "executable": false,
+      "imported_path": "legacy/bin/br/com/sintechs/stufaSerialRead/Main.class"
+    },
+    {
+      "original_path": "bin/br/com/sintechs/stufaSerialRead/MessageReaderThread.class",
+      "sha256": "bf4e84ae937c3aacf82b277354817fd35a2ab3557add94c43e53b376c8eda392",
+      "bytes": 2279,
+      "executable": false,
+      "imported_path": "legacy/bin/br/com/sintechs/stufaSerialRead/MessageReaderThread.class"
+    },
+    {
+      "original_path": "dependency-reduced-pom.xml",
+      "sha256": "99c11b3ba7c4f49918c53a9d14020ef86be612714deeca503e806553f8b4752d",
+      "bytes": 1574,
+      "executable": false,
+      "imported_path": "legacy/dependency-reduced-pom.xml"
+    },
+    {
+      "original_path": "lib/arduino-src/AlertBox.java",
+      "sha256": "300b65d3b22cc70b28827dd10a1b73d2b3e7f8a22bb677c477f3047750e935ac",
+      "bytes": 908,
+      "executable": false,
+      "imported_path": "legacy/lib/arduino-src/AlertBox.java"
+    },
+    {
+      "original_path": "lib/arduino-src/Arduino.java",
+      "sha256": "cbe36f58e4070eadd694d2b9f70458215c311c737c2cbc182406cff38c60efcb",
+      "bytes": 3873,
+      "executable": false,
+      "imported_path": "legacy/lib/arduino-src/Arduino.java"
+    },
+    {
+      "original_path": "lib/arduino-src/PortDropdownMenu.java",
+      "sha256": "10db2aadad53413bc32a36c86514940e61ec569d1c60d639e55663ac49700639",
+      "bytes": 415,
+      "executable": false,
+      "imported_path": "legacy/lib/arduino-src/PortDropdownMenu.java"
+    },
+    {
+      "original_path": "lib/arduino.jar",
+      "sha256": "1cf9b04a21e4139b10b24ab71845fbbc87e0fb28eb5d7d8defbc22ca8c0d463b",
+      "bytes": 6873,
+      "executable": false,
+      "imported_path": "legacy/lib/arduino.jar"
+    },
+    {
+      "original_path": "pom.xml",
+      "sha256": "a3b2a5d13f13dc783e87d4f83696cd33185fca174a91b81754b7168112371a76",
+      "bytes": 4150,
+      "executable": false,
+      "imported_path": "legacy/pom.xml"
+    },
+    {
+      "original_path": "resources-docs/concepts",
+      "sha256": "09993aa7fb74bc9c217501ed092b9200d88a0b03fa5efbc91e65826b1acc1663",
+      "bytes": 4728,
+      "executable": false,
+      "imported_path": "legacy/resources-docs/concepts"
+    },
+    {
+      "original_path": "resources-docs/ml",
+      "sha256": "31e9b3efc54c91d24992aef5604d66f704b5b21d9c10081e63dbda7047b66e4d",
+      "bytes": 976,
+      "executable": false,
+      "imported_path": "legacy/resources-docs/ml"
+    },
+    {
+      "original_path": "resources-docs/specs.odt",
+      "sha256": "552d1cfe1907f0f72eb8f14e00d83b6b5b8d12a4542f956927162dca00d532b6",
+      "bytes": 547499,
+      "executable": false,
+      "imported_path": "legacy/resources-docs/specs.odt"
+    },
+    {
+      "original_path": "resources-docs/yaproject.odt",
+      "sha256": "f808ca8fc89359ef197b516d64090b46338db5ceb6c7f2eefddace2872270c47",
+      "bytes": 223229,
+      "executable": false,
+      "imported_path": "legacy/resources-docs/yaproject.odt"
+    },
+    {
+      "original_path": "resources-docs/yaproject.pdf",
+      "sha256": "097bc592d51bdc3f1a4d0de48114cd35b290a9b5852c04200c7cdb94b3ed506e",
+      "bytes": 314309,
+      "executable": false,
+      "imported_path": "legacy/resources-docs/yaproject.pdf"
+    },
+    {
+      "original_path": "resources-docs/yaproject2.odt",
+      "sha256": "fe5bdb5b2ecad88e72983b7cd90aad72656649dca6120b78ad268a48fc683e3d",
+      "bytes": 64991,
+      "executable": false,
+      "imported_path": "legacy/resources-docs/yaproject2.odt"
+    },
+    {
+      "original_path": "resources-docs/yaproject2.pdf",
+      "sha256": "9e6a754d00991b7ce0e96397b3fa9551ebaf5de2392a38d929e0719a5677b9bd",
+      "bytes": 274435,
+      "executable": false,
+      "imported_path": "legacy/resources-docs/yaproject2.pdf"
+    },
+    {
+      "original_path": "resources/META-INF/kmodule.xml",
+      "sha256": "1dc093b44c77dc5ff079a022c84fdec6823c10e6540808e1a7be0721bc19956a",
+      "bytes": 487,
+      "executable": false,
+      "imported_path": "legacy/resources/META-INF/kmodule.xml"
+    },
+    {
+      "original_path": "resources/resources/rules/boards/arduino_climatizaion_boards/actuation.drl",
+      "sha256": "7bda4a035f144d91e509a49aebb0f21f1cdcd6445a5607208b452825b170fbc6",
+      "bytes": 3172,
+      "executable": false,
+      "imported_path": "legacy/resources/resources/rules/boards/arduino_climatizaion_boards/actuation.drl"
+    },
+    {
+      "original_path": "resources/resources/rules/boards/arduino_climatizaion_boards/climatization.drl",
+      "sha256": "151ce72ba2cb83af5905db6849c609072ce21c9a0d8ddf7916fd6cfffb986aa3",
+      "bytes": 5931,
+      "executable": false,
+      "imported_path": "legacy/resources/resources/rules/boards/arduino_climatizaion_boards/climatization.drl"
+    },
+    {
+      "original_path": "resources/resources/rules/boards/test_leo/regra1.drl",
+      "sha256": "1fdf792f68f4152562921df508adda8ba748c45a29c6f20c547fd74a29bd349b",
+      "bytes": 671,
+      "executable": false,
+      "imported_path": "legacy/resources/resources/rules/boards/test_leo/regra1.drl"
+    },
+    {
+      "original_path": "resources/resources/rules/handlers/event_handler.drl",
+      "sha256": "12483d220467987d5f9d8c84710ee884039b1026b47b53f11656690b980a1191",
+      "bytes": 1171,
+      "executable": false,
+      "imported_path": "legacy/resources/resources/rules/handlers/event_handler.drl"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/GlobalProperties.java",
+      "sha256": "272f18ed1c8d53aa05a4d7a9eb4ef64447f938a38a9573bffcab4b721c6070a1",
+      "bytes": 18472,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/GlobalProperties.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/Main.java",
+      "sha256": "82bc2adae053e6b315c8f42ac5c4508c9a3f545a79f4b9ca6d6da83781d8594b",
+      "bytes": 1261,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/Main.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/MessageQueue.java",
+      "sha256": "22a7d74049d7641aca0c8e7aabc52be4fe9254fda4818a670832c29a55135cc8",
+      "bytes": 646,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/MessageQueue.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/MessageReaderThread.java",
+      "sha256": "ba016ecd9fa1f3f337a34726cbfd07afa04fc5c7ae119059e607417b633bbb24",
+      "bytes": 4021,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/MessageReaderThread.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/customer_models/ClimatizationModuleData.java",
+      "sha256": "e7701e49513df2fb107a95010ca78aa8959b9e9f7286869afc1c5cbe95d26dfc",
+      "bytes": 3605,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/customer_models/ClimatizationModuleData.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/drools/DebugEventListener.java",
+      "sha256": "9ed9e1e4486a396c5337c618ad2b6a9412e6cb2f988faec8ea03b55ba7f2e24f",
+      "bytes": 577,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/drools/DebugEventListener.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/drools/DroolsActionHandler.java",
+      "sha256": "60d9c5b4fde1fef23d7d357f878d65c3e2b01e21b24bb831cfad34510a72d145",
+      "bytes": 2392,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/drools/DroolsActionHandler.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/drools/EventHandler.java",
+      "sha256": "4139609c680e03ad3bf5e460a95d8f74c123c54b52f7220926ad5b9edf6fe2fa",
+      "bytes": 1055,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/drools/EventHandler.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/drools/ExpertSystemHandler.java",
+      "sha256": "bac55da815722ce0aa0db86024ac45b6093a22b7b8ee31c0adeb6bf95a6d9fbb",
+      "bytes": 5781,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/drools/ExpertSystemHandler.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/ipc/IPCHandler.java",
+      "sha256": "1f0611fe492d4c20d7b90a785b34a41706be70cc7e650e37d438f1de1ba1592f",
+      "bytes": 1093,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/ipc/IPCHandler.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/ipc/IPCMessage.java",
+      "sha256": "49648f0e70ac887ccc9438c6c26432d4aace447b4861c1a17c6d326f6a5dad12",
+      "bytes": 1198,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/ipc/IPCMessage.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/ipc/IPCServer.java",
+      "sha256": "da091747dbb2f02e0fee8bffe73e0dc35529b717dd0f6198be77b5baff084801",
+      "bytes": 1647,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/ipc/IPCServer.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/ipc/IPCWriteInterrupt.java",
+      "sha256": "17a9e9dbef465d17322838fdbe80ef14d24a3e76b1977f3c37f11be4415b3cf8",
+      "bytes": 730,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/ipc/IPCWriteInterrupt.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/models/ClimatizationEvent.java",
+      "sha256": "84566afcc686301dc1e493dd4dae2690cfd0bcba5b9dbb12b974f624290ed734",
+      "bytes": 7383,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/models/ClimatizationEvent.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/models/ClimatizationEventHandler.java",
+      "sha256": "e55acd34f727b51d1fd54d43e773923439dcf6e85459d7d0f2d0d5bae4eff8c0",
+      "bytes": 5178,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/models/ClimatizationEventHandler.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/models/ClimatizationEventStack.java",
+      "sha256": "3bc3f4c73d40132f1f63580c11139dbc9fbd7a609ad414af16b0d23b67bfb69b",
+      "bytes": 11495,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/models/ClimatizationEventStack.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/models/RuleEvent.java",
+      "sha256": "85781b981f4822a6bfc40b6ef845d811d3b6cbc5ee24a0b9f679fe29a276f7e5",
+      "bytes": 7305,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/models/RuleEvent.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/models/Utils.java",
+      "sha256": "1c33643ede1546215ee34a33f07b5c539505350616c7a72f5448873411d22fd2",
+      "bytes": 433,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/models/Utils.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/models/VgerActuator.java",
+      "sha256": "157608f7b4831c412b63991ae6da52422f1851377aaf3045de12288d52e34e99",
+      "bytes": 5395,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/models/VgerActuator.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/models/VgerAlert.java",
+      "sha256": "1b0cef3f16089df7e5b347c3b57f6d6c603ac4052db5bd16cfece9b7b9929161",
+      "bytes": 1354,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/models/VgerAlert.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/models/VgerModule.java",
+      "sha256": "bc9fd7a95d9a31fbd717b07632f62885039773dcb93af8cda5575d0931145b91",
+      "bytes": 5427,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/models/VgerModule.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/models/VgerModulesType.java",
+      "sha256": "1798d801a292cbd37ab8d0d763b45eefd4de8898cfb18c87d5396e418e4f1988",
+      "bytes": 2937,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/models/VgerModulesType.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/models/VgerSampling.java",
+      "sha256": "7e85834b5c3f295acd62fe6af87e424111d2d8cdaebe4048181beb64f58ae166",
+      "bytes": 9552,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/models/VgerSampling.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/models/VgerSamplingActuator.java",
+      "sha256": "dd588d472cf400ab2b037ef6583e7fabaaca7dad00dc6a46a52f2e0e813f3507",
+      "bytes": 5051,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/models/VgerSamplingActuator.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/models/VgerSamplingPack.java",
+      "sha256": "f0933d575f54fc2a9f1dcdcd399a82ced65a45e469fa625ac634fcede49292cf",
+      "bytes": 971,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/models/VgerSamplingPack.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/models/VgerSamplingSensor.java",
+      "sha256": "b6a4dda04ec242cd81d3996793e39ff62009f0c52a79710922f4cd8d93438936",
+      "bytes": 4758,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/models/VgerSamplingSensor.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/models/VgerSensor.java",
+      "sha256": "31979bcf16e05dc10d2cd209ea9737e56805b1896c32d11a583d4585574d7d60",
+      "bytes": 4772,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/models/VgerSensor.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/modules/ModulesHandler.java",
+      "sha256": "de405241fe850784d724033a52aeaaa1edb516470995904b92b3125ad8ed5c79",
+      "bytes": 2715,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/modules/ModulesHandler.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/rest/RESTClient.java",
+      "sha256": "c45da7917ed3172fdfd627f4ed2da6d460b041c1534d58348eb5156453cdc1ff",
+      "bytes": 16314,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/rest/RESTClient.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/serial/SerialComm.java",
+      "sha256": "c30b6065d407fc3aab814abdcc39fddcee3c390c8a0d39c982dd64f66c041c85",
+      "bytes": 7272,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/serial/SerialComm.java"
+    },
+    {
+      "original_path": "src/br/com/vger/stufa/serial/SerialCommunicationHandler.java",
+      "sha256": "66f696523266ff33dd89580f5b5998138a20a0bffe7f71edca2aa9d21f79804c",
+      "bytes": 2557,
+      "executable": false,
+      "imported_path": "legacy/src/br/com/vger/stufa/serial/SerialCommunicationHandler.java"
+    },
+    {
+      "original_path": "src/log4j.properties",
+      "sha256": "47293a42addec2c39400aa808294f9192c4252251a480c34581da17f6c2163f9",
+      "bytes": 846,
+      "executable": false,
+      "imported_path": "legacy/src/log4j.properties"
+    }
+  ],
+  "excluded": [
+    {
+      "original_path": "resources-docs/CNPH-COLEC.PLANT.-4-93.pdf",
+      "sha256": "215773825bc280eb29e38aefb15e82a0475f48c70ee83a0903ecfa0ff2fdf856",
+      "bytes": 36084869,
+      "executable": false,
+      "reason": "External reference publication; redistribution permission not established."
+    },
+    {
+      "original_path": "resources-docs/Construção de estufas-embrapa.pdf",
+      "sha256": "713b1fdb18fe71d1a4f51cbd0236906dc2fa2d623741d141473fb3281f20033c",
+      "bytes": 1462461,
+      "executable": false,
+      "reason": "External reference publication; redistribution permission not established."
+    },
+    {
+      "original_path": "resources-docs/Estufa Climatizada-etec.pdf",
+      "sha256": "45c59ecdfd704de49c497d5b1bb2ae726ff5d7a1af45f0e3c6fad837be6ca486",
+      "bytes": 1367795,
+      "executable": false,
+      "reason": "External reference publication; redistribution permission not established."
+    },
+    {
+      "original_path": "resources-docs/embrapa-conceitos.pdf",
+      "sha256": "d4aafea0d86a8b468d74fc8c4e959563d0d6cf36ff77c5c979132fa16b05d3c5",
+      "bytes": 505306,
+      "executable": false,
+      "reason": "External reference publication; redistribution permission not established."
+    }
+  ]
+}
