@@ -112,3 +112,7 @@ protocol-compatibility:
 .PHONY: protected-check
 protected-check:
 	$(PYTHON) scripts/protected_check.py
+
+.PHONY: scheduled-check
+scheduled-check:
+	$(PYTHON) scripts/scheduled_check.py
