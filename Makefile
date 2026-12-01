@@ -98,3 +98,8 @@ overlay-stage:
 .PHONY: kb-inspect
 kb-inspect:
 	@$(PYTHON) scripts/kb_inspect.py "$(ARCHIVE)"
+
+# STF-01-A offline protocol contract witness; no device or service execution.
+.PHONY: protocol-check
+protocol-check:
+	$(PYTHON) scripts/protocol_check.py

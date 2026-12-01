@@ -1,51 +1,79 @@
 {
   "format": "CC-REVIEWED-OVERLAY-1",
-  "base_commit": "64c99ba57f24e4966bcdb778f9ea4c47951069a7",
-  "milestone": "STF-00-A2-B",
+  "base_commit": "62f646cafc61c6147892c51a67562f500c634fcb",
+  "milestone": "STF-01-A",
   "files": {
+    "Makefile": {
+      "sha256": "d55bb60498c752c0702da1019d1812f44a9cb8c0deebb8a9c9ff85c1690df7a6",
+      "bytes": 4276
+    },
     "audit/kb-events.jsonl": {
-      "sha256": "f8bd5568126487941ca90fa0890909b39de94ea4fbc5d1fb956efc010d6e3b08",
-      "bytes": 19115
+      "sha256": "16f97d2cc4f3f22a42a0187429243e86db8900a62bfa6ee14242ba370a1d962b",
+      "bytes": 22173
     },
     "docs/developer-guide.md": {
-      "sha256": "f94294c8119a430e191469d78bd902caf3f981d752c4d811d0c4157ad3ab0e72",
-      "bytes": 2721
+      "sha256": "2bfb3c7fc43905363e931daa47f28184d1b11c10bd476a2812e067c4f722ab33",
+      "bytes": 2988
     },
     "docs/integration/README.md": {
-      "sha256": "3d91822bfc31f7a2f61805b2c9f5609ac559e319632af6f2c686e36349aee021",
-      "bytes": 1927
+      "sha256": "08b0f3578c2f7174eacf8923aa655024b5d1de2bd03b1e3af2e02944d0dba848",
+      "bytes": 2235
     },
     "docs/roadmap.md": {
-      "sha256": "be3fd743ce0ebe73d3f898a658b2e8729fbf5e27abdd0a8528b1bbd00f7e8153",
-      "bytes": 5044
+      "sha256": "00039ba04e789698365fb483f75180b8e105d6b1f9deffe2c7aaeeab19fe7e74",
+      "bytes": 5692
     },
-    "docs/validation/stf-00-a2-b.md": {
-      "sha256": "a5f22778dfdd73069eaab314d5f3841428e56db12cd204c8fb1ff55f58306e44",
-      "bytes": 3504
+    "docs/validation/stf-01-a.md": {
+      "sha256": "a94dcced5cd6935e71e5e865b3c43f063f726401e389896d3b2f7368c161d58d",
+      "bytes": 3389
     },
-    "knowledge/checkpoints/stufas/STF_00_A2_20261201_B.md": {
-      "sha256": "1a240d3373c3c260667c43f9cfa2c53fd5f645440103d9d40214605a43c72657",
-      "bytes": 2782
+    "knowledge/checkpoints/stufas/STF_01_A_20261201.md": {
+      "sha256": "fd09719293235eca3aad8edb5f20514d781d4fdc53c16d5d8f1f0a7f36eedcbf",
+      "bytes": 4413
     },
-    "knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261201_A2B.md": {
-      "sha256": "5151e42aaeb97d6e19736cd4df6c44627610b676970105cebcb664b8b39dca6e",
-      "bytes": 5221
+    "knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261201_STF01A.md": {
+      "sha256": "cbd0c4e05c5979aa4d54b21655f9365b31480a8ed10dc6acc7717df4821832cc",
+      "bytes": 6846
     },
-    "knowledge/decisions/stufas/RESOURCE_QUALIFICATION_20261201_B.md": {
-      "sha256": "f0c2473ffabe026614883162692722720af6d7af49e69bc2112f188eed64ee17",
-      "bytes": 2223
+    "knowledge/decisions/stufas/PROTOCOL_AUTHORITY_20261201.md": {
+      "sha256": "07f9e1d7cbbb7aa196c1639198d6a881a727564dfe7cadf7a915112f63d798ac",
+      "bytes": 2153
     },
-    "knowledge/indexes/stufas/CONTEXT_INDEX_20261201_A2B.md": {
-      "sha256": "e52dcc58e08918e0a0253a6153efc6e69ae7f45966866ca585ba35cbd3ba2b4d",
-      "bytes": 642
+    "knowledge/indexes/stufas/CONTEXT_INDEX_20261201_STF01A.md": {
+      "sha256": "4b2b16e74a4e313826de8851faa54770e054757c4e87a268110a57261529ba59",
+      "bytes": 644
     },
-    "knowledge/roadmap/stufas/MASTER_ROADMAP_20261201_A2B.md": {
-      "sha256": "10cc3c291a9b1a1a10c6c017f45c28234185905e6b899b2351bfbf8e7b74fe12",
-      "bytes": 5412
+    "knowledge/roadmap/stufas/MASTER_ROADMAP_20261201_STF01A.md": {
+      "sha256": "860195a821f5b409f6761644e4c946efefa53fa52cd22a1c32c46e5a1097a1ec",
+      "bytes": 6056
     },
     "prompts/STUFAS_CONTINUATION.md": {
-      "sha256": "6b4405e6d45d0cf71a0cab3ceefe7c99d69a24e033be97420a1efd1f88da6e08",
-      "bytes": 805
+      "sha256": "602d81ff372d06e5ae546f893fe29b5b3bfe447231417071fa6109ed596f2545",
+      "bytes": 1028
+    },
+    "protocol/4bcp/ProtocolWitness.java": {
+      "sha256": "46861205e76235fdf80ac4b5a988a6467d559a9160fab899dba6b34a787753c4",
+      "bytes": 2334
+    },
+    "protocol/4bcp/README.md": {
+      "sha256": "dd2a5e1a3c8872b2fc69636de68f3a6335a1e35e8a60bd0dd9da0f12a4225058",
+      "bytes": 4189
+    },
+    "protocol/4bcp/registry.json": {
+      "sha256": "d57f9ce94fec0c6eb8306a9a1d2ba39aa60ab1fb8d8d0877a73ef263b083008e",
+      "bytes": 5750
+    },
+    "protocol/4bcp/vectors.json": {
+      "sha256": "9f643abb5333f9ec14a708db4e87d8eafe3a69f995e804676fae7959d83f89ce",
+      "bytes": 8765
+    },
+    "scripts/protocol_check.py": {
+      "sha256": "73d29a6f5d10ceda2baa080a9d6c9764bf41ab953bc0e00330080a8b4913a4f6",
+      "bytes": 3771
+    },
+    "tests/test_protocol_contract.py": {
+      "sha256": "e0b9f8fe9768e6885d86839a432a88d3f71dd98108bf9ce5efe3ee1a0d58f1e9",
+      "bytes": 1075
     }
   },
   "tracked_paths": [
@@ -92,6 +120,7 @@
     "docs/validation/stf-00-a2-a.md",
     "docs/validation/stf-00-a2-b.md",
     "docs/validation/stf-00-a2-historical-inventory.md",
+    "docs/validation/stf-01-a.md",
     "doctrine/core/000_IMMUTABLE_SAFETY.md",
     "doctrine/development/020_DEVELOPMENT_DOCTRINE.md",
     "doctrine/global/010_WORKING_DOCTRINE.md",
@@ -108,6 +137,7 @@
     "knowledge/checkpoints/stufas/STF_00_A2_20261201_A.md",
     "knowledge/checkpoints/stufas/STF_00_A2_20261201_B.md",
     "knowledge/checkpoints/stufas/STF_00_I_20261130223800.md",
+    "knowledge/checkpoints/stufas/STF_01_A_20261201.md",
     "knowledge/contexts/stufas/HISTORICAL_REVIEW_20261130223800.md",
     "knowledge/contexts/stufas/IDENTITY_20261130223800.md",
     "knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261130223800.md",
@@ -115,9 +145,11 @@
     "knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261201_A2.md",
     "knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261201_A2B.md",
     "knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261201_H01.md",
+    "knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261201_STF01A.md",
     "knowledge/decisions/stufas/COORDINATED_MODULES_20261201.md",
     "knowledge/decisions/stufas/COORDINATED_MODULES_20261201_H01.md",
     "knowledge/decisions/stufas/INITIAL_IMPORT_DECISIONS_20261130223800.md",
+    "knowledge/decisions/stufas/PROTOCOL_AUTHORITY_20261201.md",
     "knowledge/decisions/stufas/RESOURCE_QUALIFICATION_20261201.md",
     "knowledge/decisions/stufas/RESOURCE_QUALIFICATION_20261201_B.md",
     "knowledge/indexes/stufas/CONTEXT_INDEX_20261130223800.md",
@@ -125,6 +157,7 @@
     "knowledge/indexes/stufas/CONTEXT_INDEX_20261201_A2.md",
     "knowledge/indexes/stufas/CONTEXT_INDEX_20261201_A2B.md",
     "knowledge/indexes/stufas/CONTEXT_INDEX_20261201_H01.md",
+    "knowledge/indexes/stufas/CONTEXT_INDEX_20261201_STF01A.md",
     "knowledge/memories/stufas/AUTHOR_DESIGN_INTENT_20261130223800.md",
     "knowledge/requirements/stufas/PROTECTED_MEMORY_SD_RECOVERY_20261130223800.md",
     "knowledge/requirements/stufas/REPOSITORY_REQUIREMENTS_20261130223800.md",
@@ -133,6 +166,7 @@
     "knowledge/roadmap/stufas/MASTER_ROADMAP_20261201_A2.md",
     "knowledge/roadmap/stufas/MASTER_ROADMAP_20261201_A2B.md",
     "knowledge/roadmap/stufas/MASTER_ROADMAP_20261201_H01.md",
+    "knowledge/roadmap/stufas/MASTER_ROADMAP_20261201_STF01A.md",
     "knowledge/sessions/stufas/SESSION_INITIAL_IMPORT_20261130223800.md",
     "legacy/.classpath",
     "legacy/.github/FUNDING.yml",
@@ -206,6 +240,10 @@
     "prompts/WEB_BOOTSTRAP.md",
     "prompts/WEB_IMPORT.md",
     "prompts/WEB_TO_CODEX.md",
+    "protocol/4bcp/ProtocolWitness.java",
+    "protocol/4bcp/README.md",
+    "protocol/4bcp/registry.json",
+    "protocol/4bcp/vectors.json",
     "protocol/CC-KEP.md",
     "runtime/.gitkeep",
     "schemas/manifest.example.json",
@@ -215,6 +253,7 @@
     "scripts/git_revisions.py",
     "scripts/kb_audit.py",
     "scripts/kb_inspect.py",
+    "scripts/protocol_check.py",
     "scripts/review_overlay.py",
     "scripts/verify_initial_import.py",
     "scripts/workflow.py",
@@ -224,6 +263,7 @@
     "tests/test_git_revisions.py",
     "tests/test_kb_audit.py",
     "tests/test_portable_workflow.py",
+    "tests/test_protocol_contract.py",
     "tests/test_readiness.py"
   ]
 }
