@@ -103,3 +103,8 @@ kb-inspect:
 .PHONY: protocol-check
 protocol-check:
 	$(PYTHON) scripts/protocol_check.py
+
+# STF-01-B: offline request/response compatibility; no device or service access.
+.PHONY: protocol-compatibility
+protocol-compatibility:
+	$(PYTHON) scripts/compatibility_check.py
