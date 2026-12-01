@@ -116,3 +116,7 @@ protected-check:
 .PHONY: scheduled-check
 scheduled-check:
 	$(PYTHON) scripts/scheduled_check.py
+
+.PHONY: watermark-check
+watermark-check:
+	$(PYTHON) scripts/watermark_check.py
