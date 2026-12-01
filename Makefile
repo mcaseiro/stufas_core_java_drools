@@ -108,3 +108,7 @@ protocol-check:
 .PHONY: protocol-compatibility
 protocol-compatibility:
 	$(PYTHON) scripts/compatibility_check.py
+
+.PHONY: protected-check
+protected-check:
+	$(PYTHON) scripts/protected_check.py
