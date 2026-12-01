@@ -1,0 +1,264 @@
+{
+  "format": "CC-REVIEWED-OVERLAY-1",
+  "base_commit": "a03755f57357d02b1f3fbcefe540549f047888a4",
+  "milestone": "STF-00-A1-H01",
+  "files": {
+    "ARCHITECTURE.md": {
+      "sha256": "1f60943b096d40abd7747207a9e8a0ff0c260916fa36fd8b4178eb30ea09d928",
+      "bytes": 873
+    },
+    "audit/kb-events.jsonl": {
+      "sha256": "a4da23c425a29bb0e6108080d5090dcb4d517f2bb049206f9ee8d0c299fbc884",
+      "bytes": 13004
+    },
+    "docs/developer-guide.md": {
+      "sha256": "25c328ddb292a1beb47f440119dd680a1db05735e798456af965589814d3dbb4",
+      "bytes": 2140
+    },
+    "docs/integration/README.md": {
+      "sha256": "07a6c018cf10adaf01517e6e1f01b0c4acad400efaa470a1584072e6c37052ff",
+      "bytes": 1354
+    },
+    "docs/integration/compatibility-20261201.md": {
+      "sha256": "428724a14fbd883c170fb8e22d2fb4dfc47bde8443d43df1115155abd35b2888",
+      "bytes": 1487
+    },
+    "docs/integration/database-authority.md": {
+      "sha256": "2c10281ffd59c868d33eaa44237ad0c3e02011ec612bcc73a477fd3d6c1ef787",
+      "bytes": 7498
+    },
+    "docs/integration/serial-bench-v0.md": {
+      "sha256": "c5edfd63e7162ab8ec4b88314280ce2442629f10ff542843235b2a4fd80f75d6",
+      "bytes": 7923
+    },
+    "docs/integration/web-ihm-design.md": {
+      "sha256": "b1b1cdc39d7a2c644002056381de3f31ce0ed0274ec34d03edfdc0a876719758",
+      "bytes": 1738
+    },
+    "docs/roadmap.md": {
+      "sha256": "271e789f6238bcfc03fc5d938b3081363b3c7e39934273158afbaea0547c3853",
+      "bytes": 4821
+    },
+    "docs/validation/stf-00-a1-h01.md": {
+      "sha256": "a0c420c5b8098ff680d6634c0a70a1d223622c185dbdba65d92e54fd299abcb3",
+      "bytes": 3887
+    },
+    "docs/validation/stf-00-a1.md": {
+      "sha256": "7635e09c9c40d8799a9f0c92866555dbb977a161f6f51b3ab3cfdda56aaf4498",
+      "bytes": 1679
+    },
+    "doctrine/project/extensions/20261201_STUFAS_COORDINATED_MODULES.md": {
+      "sha256": "0f75e85fdb5773f6bba62e654533c2a7428d9e0539d17a9c354b0e15a49b437e",
+      "bytes": 1446
+    },
+    "knowledge/checkpoints/stufas/STF_00_A1_20261201.md": {
+      "sha256": "3e671507eed217a361d2f76ed558a0211781c7fb69b10a86b9f4f15d2aa596db",
+      "bytes": 3108
+    },
+    "knowledge/checkpoints/stufas/STF_00_A1_20261201_H01.md": {
+      "sha256": "a2576853c2a74761829b489afe56030b9faaa2ba2d17f3ccf3b9f979bb17404b",
+      "bytes": 3832
+    },
+    "knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261201.md": {
+      "sha256": "c9452501ee0a4dc62b5235456215b86e275ff857cf6f1313054ae1c3cac5314d",
+      "bytes": 13372
+    },
+    "knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261201_H01.md": {
+      "sha256": "4752e5fb808fb2f3ed5f287c13d72a0d99f8cd198c16d00b28cfe458a4888fc7",
+      "bytes": 11820
+    },
+    "knowledge/decisions/stufas/COORDINATED_MODULES_20261201.md": {
+      "sha256": "d2e009ca76f422839df33a62377b682c8afcf77f6e92b8a307fa40afad55d78d",
+      "bytes": 7652
+    },
+    "knowledge/decisions/stufas/COORDINATED_MODULES_20261201_H01.md": {
+      "sha256": "3ab768fc526796892ebc8d16a4f32dd5401efd5a2b09aa6bd6d0c3fa2dc98390",
+      "bytes": 3562
+    },
+    "knowledge/indexes/stufas/CONTEXT_INDEX_20261201.md": {
+      "sha256": "06d1eb9badc30bfcddb58131da4d952de571260468ef051687d8c6be9f6a8179",
+      "bytes": 758
+    },
+    "knowledge/indexes/stufas/CONTEXT_INDEX_20261201_H01.md": {
+      "sha256": "79351f113bd8228ec4d093e087d0786b3e97ed13094b73eafe6bab933fd34193",
+      "bytes": 662
+    },
+    "knowledge/roadmap/stufas/MASTER_ROADMAP_20261201.md": {
+      "sha256": "4fd340d7babc9954c4e830d36a863998fdacacf930184d21c9f8d48f77c04be6",
+      "bytes": 5390
+    },
+    "knowledge/roadmap/stufas/MASTER_ROADMAP_20261201_H01.md": {
+      "sha256": "1f7b3c1c50db4145dd1e317071f1f08d517700c3081d8d7e3c9530126087493e",
+      "bytes": 5181
+    },
+    "prompts/STUFAS_CONTINUATION.md": {
+      "sha256": "396ab3aed494412973a1301f68edc82c2db3e7272a05f31d6b5ccb3c98aee84f",
+      "bytes": 1071
+    }
+  },
+  "tracked_paths": [
+    ".gitignore",
+    "AGENTS.md",
+    "ARCHITECTURE.md",
+    "CC_OVERLAY_MANIFEST.json",
+    "INITIAL_IMPORT_MANIFEST.json",
+    "LICENSE",
+    "Makefile",
+    "NOTICE",
+    "README.md",
+    "audit/README.md",
+    "audit/kb-events.jsonl",
+    "benchmarks/history.json",
+    "cc-kep-v0.1.0/README.md",
+    "cc-kep-v0.1.0/bootstrap/CODEX.md",
+    "cc-kep-v0.1.0/bootstrap/WEB.md",
+    "cc-kep-v0.1.0/prompts/CODEX_TO_WEB.md",
+    "cc-kep-v0.1.0/prompts/WEB_IMPORT.md",
+    "cc-kep-v0.1.0/prompts/WEB_TO_CODEX.md",
+    "cc-kep-v0.1.0/protocol/CC-KEP.md",
+    "cc-kep-v0.1.0/schemas/manifest.example.json",
+    "docs/README.md",
+    "docs/architecture/overview.md",
+    "docs/architecture/protected-memory-and-sd-recovery.md",
+    "docs/developer-guide.md",
+    "docs/history/20261130-two-repository-architecture-review.md",
+    "docs/initial-import.md",
+    "docs/integration/README.md",
+    "docs/integration/compatibility-20261201.md",
+    "docs/integration/database-authority.md",
+    "docs/integration/serial-bench-v0.md",
+    "docs/integration/web-ihm-design.md",
+    "docs/provenance/CODEX_UPSTREAM_ARCHITECTURE.md",
+    "docs/provenance/CODEX_UPSTREAM_README.md",
+    "docs/provenance/README.md",
+    "docs/provenance/codex-upstream.json",
+    "docs/provenance/legacy-source-inventory.json",
+    "docs/roadmap.md",
+    "docs/validation/initial-import.md",
+    "docs/validation/stf-00-a1-h01.md",
+    "docs/validation/stf-00-a1.md",
+    "doctrine/core/000_IMMUTABLE_SAFETY.md",
+    "doctrine/development/020_DEVELOPMENT_DOCTRINE.md",
+    "doctrine/global/010_WORKING_DOCTRINE.md",
+    "doctrine/global/011_BENCHMARK_DOCTRINE.md",
+    "doctrine/global/012_NEXT_ACTIONS_DOCTRINE.md",
+    "doctrine/project/README.md",
+    "doctrine/project/extensions/20261130_STUFAS_INITIAL_IMPORT.md",
+    "doctrine/project/extensions/20261201_STUFAS_COORDINATED_MODULES.md",
+    "doctrine/project/extensions/README.md",
+    "examples/candidate-policy.example.json",
+    "knowledge/audit/stufas/PROVENANCE_20261130223800.md",
+    "knowledge/checkpoints/stufas/STF_00_A1_20261201.md",
+    "knowledge/checkpoints/stufas/STF_00_A1_20261201_H01.md",
+    "knowledge/checkpoints/stufas/STF_00_I_20261130223800.md",
+    "knowledge/contexts/stufas/HISTORICAL_REVIEW_20261130223800.md",
+    "knowledge/contexts/stufas/IDENTITY_20261130223800.md",
+    "knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261130223800.md",
+    "knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261201.md",
+    "knowledge/contexts/stufas/integration/THREE_REPOSITORY_CONTRACT_20261201_H01.md",
+    "knowledge/decisions/stufas/COORDINATED_MODULES_20261201.md",
+    "knowledge/decisions/stufas/COORDINATED_MODULES_20261201_H01.md",
+    "knowledge/decisions/stufas/INITIAL_IMPORT_DECISIONS_20261130223800.md",
+    "knowledge/indexes/stufas/CONTEXT_INDEX_20261130223800.md",
+    "knowledge/indexes/stufas/CONTEXT_INDEX_20261201.md",
+    "knowledge/indexes/stufas/CONTEXT_INDEX_20261201_H01.md",
+    "knowledge/memories/stufas/AUTHOR_DESIGN_INTENT_20261130223800.md",
+    "knowledge/requirements/stufas/PROTECTED_MEMORY_SD_RECOVERY_20261130223800.md",
+    "knowledge/requirements/stufas/REPOSITORY_REQUIREMENTS_20261130223800.md",
+    "knowledge/roadmap/stufas/MASTER_ROADMAP_20261130223800.md",
+    "knowledge/roadmap/stufas/MASTER_ROADMAP_20261201.md",
+    "knowledge/roadmap/stufas/MASTER_ROADMAP_20261201_H01.md",
+    "knowledge/sessions/stufas/SESSION_INITIAL_IMPORT_20261130223800.md",
+    "legacy/.classpath",
+    "legacy/.github/FUNDING.yml",
+    "legacy/.gitignore",
+    "legacy/.project",
+    "legacy/.settings/org.eclipse.jdt.core.prefs",
+    "legacy/.settings/org.eclipse.m2e.core.prefs",
+    "legacy/README.md",
+    "legacy/arduino2Serial/Command.java",
+    "legacy/arduino2Serial/CommandArguments.java",
+    "legacy/arduino2Serial/CommandIO.java",
+    "legacy/arduino2Serial/CommandIOArgs.java",
+    "legacy/arduino2Serial/Main.java",
+    "legacy/arduino2Serial/MessageQueue.java",
+    "legacy/assembly.sh",
+    "legacy/bin/br/com/sintechs/stufaSerialRead/Main.class",
+    "legacy/bin/br/com/sintechs/stufaSerialRead/MessageReaderThread.class",
+    "legacy/dependency-reduced-pom.xml",
+    "legacy/lib/arduino-src/AlertBox.java",
+    "legacy/lib/arduino-src/Arduino.java",
+    "legacy/lib/arduino-src/PortDropdownMenu.java",
+    "legacy/lib/arduino.jar",
+    "legacy/pom.xml",
+    "legacy/resources-docs/concepts",
+    "legacy/resources-docs/ml",
+    "legacy/resources-docs/specs.odt",
+    "legacy/resources-docs/yaproject.odt",
+    "legacy/resources-docs/yaproject.pdf",
+    "legacy/resources-docs/yaproject2.odt",
+    "legacy/resources-docs/yaproject2.pdf",
+    "legacy/resources/META-INF/kmodule.xml",
+    "legacy/resources/resources/rules/boards/arduino_climatizaion_boards/actuation.drl",
+    "legacy/resources/resources/rules/boards/arduino_climatizaion_boards/climatization.drl",
+    "legacy/resources/resources/rules/boards/test_leo/regra1.drl",
+    "legacy/resources/resources/rules/handlers/event_handler.drl",
+    "legacy/src/br/com/vger/stufa/GlobalProperties.java",
+    "legacy/src/br/com/vger/stufa/Main.java",
+    "legacy/src/br/com/vger/stufa/MessageQueue.java",
+    "legacy/src/br/com/vger/stufa/MessageReaderThread.java",
+    "legacy/src/br/com/vger/stufa/customer_models/ClimatizationModuleData.java",
+    "legacy/src/br/com/vger/stufa/drools/DebugEventListener.java",
+    "legacy/src/br/com/vger/stufa/drools/DroolsActionHandler.java",
+    "legacy/src/br/com/vger/stufa/drools/EventHandler.java",
+    "legacy/src/br/com/vger/stufa/drools/ExpertSystemHandler.java",
+    "legacy/src/br/com/vger/stufa/ipc/IPCHandler.java",
+    "legacy/src/br/com/vger/stufa/ipc/IPCMessage.java",
+    "legacy/src/br/com/vger/stufa/ipc/IPCServer.java",
+    "legacy/src/br/com/vger/stufa/ipc/IPCWriteInterrupt.java",
+    "legacy/src/br/com/vger/stufa/models/ClimatizationEvent.java",
+    "legacy/src/br/com/vger/stufa/models/ClimatizationEventHandler.java",
+    "legacy/src/br/com/vger/stufa/models/ClimatizationEventStack.java",
+    "legacy/src/br/com/vger/stufa/models/RuleEvent.java",
+    "legacy/src/br/com/vger/stufa/models/Utils.java",
+    "legacy/src/br/com/vger/stufa/models/VgerActuator.java",
+    "legacy/src/br/com/vger/stufa/models/VgerAlert.java",
+    "legacy/src/br/com/vger/stufa/models/VgerModule.java",
+    "legacy/src/br/com/vger/stufa/models/VgerModulesType.java",
+    "legacy/src/br/com/vger/stufa/models/VgerSampling.java",
+    "legacy/src/br/com/vger/stufa/models/VgerSamplingActuator.java",
+    "legacy/src/br/com/vger/stufa/models/VgerSamplingPack.java",
+    "legacy/src/br/com/vger/stufa/models/VgerSamplingSensor.java",
+    "legacy/src/br/com/vger/stufa/models/VgerSensor.java",
+    "legacy/src/br/com/vger/stufa/modules/ModulesHandler.java",
+    "legacy/src/br/com/vger/stufa/rest/RESTClient.java",
+    "legacy/src/br/com/vger/stufa/serial/SerialComm.java",
+    "legacy/src/br/com/vger/stufa/serial/SerialCommunicationHandler.java",
+    "legacy/src/log4j.properties",
+    "prompts/CODEX_BOOTSTRAP.md",
+    "prompts/CODEX_TO_WEB.md",
+    "prompts/STUFAS_CONTINUATION.md",
+    "prompts/WEB_BOOTSTRAP.md",
+    "prompts/WEB_IMPORT.md",
+    "prompts/WEB_TO_CODEX.md",
+    "protocol/CC-KEP.md",
+    "runtime/.gitkeep",
+    "schemas/manifest.example.json",
+    "scripts/benchmark.py",
+    "scripts/cc.py",
+    "scripts/doctrine_engine.py",
+    "scripts/git_revisions.py",
+    "scripts/kb_audit.py",
+    "scripts/kb_inspect.py",
+    "scripts/review_overlay.py",
+    "scripts/verify_initial_import.py",
+    "scripts/workflow.py",
+    "tests/test_benchmark.py",
+    "tests/test_cc.py",
+    "tests/test_doctrine_engine.py",
+    "tests/test_git_revisions.py",
+    "tests/test_kb_audit.py",
+    "tests/test_portable_workflow.py",
+    "tests/test_readiness.py"
+  ]
+}

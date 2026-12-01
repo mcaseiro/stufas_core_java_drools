@@ -1,3 +1,10 @@
 # Core developer guide — historical Java and modern supervisor
 
 Historical Maven Java 8 + Drools/KIE 7.20.0.Final, source `legacy/src/`, `legacy/resources/`, `legacy/pom.xml`. The archived `assembly.sh`, serial examples and compiled classes are historical only; never execute/connect before reviewed isolated build. Pin and audit dependency ranges; Maven build/test in disposable legacy copy at STF-00-A after compatibility analysis. Do not start Main on real networks. Historical Main -> ExpertSystemHandler + ModulesHandler -> REST mock -> VgerSamplingPack -> StufaSamplingStream -> ClimatizationEventStack -> StufaClimatizationStream -> actuation.drl diagnostic rule. Preserve ETL versus domain rules, correct completeness check against all required modules/devices/types, quality/time coherence, bounded fact/session lifecycle, explicit pseudo-clock vs real clock and deterministic replay. Raw network commands not currently integrated. Preserve Java long representation for unsigned 32-bit IDs with explicit bounds. Local device safety remains AVR authority; Core does not send arbitrary GPIO/memory commands. Implement action intent, correlation, durable result reconciliation and offline recovery with module journal state. Crop rules must be versioned and reviewed; historical thresholds are experimental. Web integration and new versions pending acceptance. No actual Java compile or rules run claimed.
+
+## 01/12/2026 — STF-00-A1
+
+Initial import publication independently verified at `a03755f57357d02b1f3fbcefe540549f047888a4`. This overlay updates only project knowledge and documentation; no Java/PHP/runtime/schema implementation. Read [roadmap](roadmap.md), [database authority](integration/database-authority.md), [IHM](integration/web-ihm-design.md) and [compatibility](integration/compatibility-20261201.md). Old legacy guidance remains archival; no historical execution.
+
+## H01
+See [H01 validation](validation/stf-00-a1-h01.md) and updated [serial bench](integration/serial-bench-v0.md), [database authority](integration/database-authority.md) and [roadmap](roadmap.md). Earlier pending-hardware status is historical.
